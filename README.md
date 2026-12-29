@@ -1,2 +1,2 @@
 # NIGEL LabVIEW Examples
-LabVIEW Examples Generated with NIGEL including Prompts
+LabVIEW Examples generated with NIGEL including Prompts
