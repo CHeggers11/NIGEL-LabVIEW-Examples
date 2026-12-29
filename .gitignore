@@ -1,0 +1,10 @@
+# LabVIEW build outputs and temporary/state files
+builds/
+*.aliases
+*.lvlps
+*.lvprojstate
+
+# Windows & editor artifacts
+Thumbs.db
+Desktop.ini
+*.bak
